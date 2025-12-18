@@ -1,4 +1,2 @@
-qrcode
-gtts
 streamlit
-uuid
+pandas
